@@ -1,0 +1,6 @@
+rust/target/
+go/obsigil-bench
+python/.venv/
+python/__pycache__/
+ts/node_modules/
+.iloc-cache.json

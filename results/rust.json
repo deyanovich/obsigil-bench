@@ -1,0 +1,102 @@
+{
+  "language": "rust",
+  "versions": {
+    "obsigil": "1.0.0",
+    "jsonwebtoken": "9.3.1",
+    "josekit": "0.10.3",
+    "serde_json": "1.0.150"
+  },
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "results": [
+    {
+      "format": "obsigil-siv",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 57
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 114
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 312
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 637663.953241534
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 279004.3899721969
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 165
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 248
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 523
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 1003787.8938618927
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 422242.0706375491
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 165
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 248
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 523
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 410522.32737200795
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 313287.00745417795
+    }
+  ]
+}

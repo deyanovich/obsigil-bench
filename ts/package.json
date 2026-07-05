@@ -1,0 +1,13 @@
+{
+  "name": "obsigil-bench-ts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "bench": "node bench.mjs"
+  },
+  "dependencies": {
+    "@obsigil/server": "0.1.0",
+    "jose": "^6.2.3"
+  }
+}

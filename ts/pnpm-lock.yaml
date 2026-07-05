@@ -1,0 +1,54 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@obsigil/server':
+        specifier: 0.1.0
+        version: 0.1.0
+      jose:
+        specifier: ^6.2.3
+        version: 6.2.3
+
+packages:
+
+  '@noble/ciphers@2.2.0':
+    resolution: {integrity: sha512-Z6pjIZ/8IJcCGzb2S/0Px5J81yij85xASuk1teLNeg75bfT07MV3a/O2Mtn1I2se43k3lkVEcFaR10N4cgQcZA==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/hashes@2.2.0':
+    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
+    engines: {node: '>= 20.19.0'}
+
+  '@obsigil/core@0.1.0':
+    resolution: {integrity: sha512-vG9wza/JytXmmk6/VGgu0ntwhPIOqcR/AlI7WR4BYnNi1Q1mUTgJX67MgluJ3U19SyT+D3K3tRg++dKHfiqDEw==}
+    engines: {node: '>=20'}
+
+  '@obsigil/server@0.1.0':
+    resolution: {integrity: sha512-AfhcEQVdAAKHFrYblIY85FD67mHwCwveipTJRZe1hLz7BhI+ogiuSDeVCUtIepgy7akdwkZPM2QPIStOSG/9RQ==}
+    engines: {node: '>=20'}
+
+  jose@6.2.3:
+    resolution: {integrity: sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==}
+
+snapshots:
+
+  '@noble/ciphers@2.2.0': {}
+
+  '@noble/hashes@2.2.0': {}
+
+  '@obsigil/core@0.1.0':
+    dependencies:
+      '@noble/ciphers': 2.2.0
+      '@noble/hashes': 2.2.0
+
+  '@obsigil/server@0.1.0':
+    dependencies:
+      '@obsigil/core': 0.1.0
+
+  jose@6.2.3: {}

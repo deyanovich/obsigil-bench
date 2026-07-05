@@ -1,0 +1,102 @@
+{
+  "language": "go",
+  "versions": {
+    "go": "1.26.4-X:nodwarf5",
+    "go-jose": "4.1.4",
+    "golang-jwt/jwt": "5.3.1",
+    "obsigil": "1.0.0"
+  },
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "results": [
+    {
+      "format": "obsigil-siv",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 57
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 114
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 312
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 154884.3067769334
+    },
+    {
+      "format": "obsigil-siv",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 80308.57056454582
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 165
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 248
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 523
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 137039.02948959314
+    },
+    {
+      "format": "jwt-hs256",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 93192.39335727699
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "minimal",
+      "op": "size",
+      "token_chars": 165
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "size",
+      "token_chars": 245
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "heavy",
+      "op": "size",
+      "token_chars": 520
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "mint",
+      "ops_per_sec": 51646.880040557284
+    },
+    {
+      "format": "jwe-a256gcm",
+      "profile": "typical",
+      "op": "verify",
+      "ops_per_sec": 40606.987282040674
+    }
+  ]
+}
